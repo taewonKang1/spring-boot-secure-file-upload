@@ -1,0 +1,3 @@
+rootProject.name = 'spring-boot-secure-file-upload'
+
+include 'secure-app'
